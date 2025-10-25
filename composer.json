@@ -1,0 +1,21 @@
+{
+    "name": "plopster/jwt-auth",
+    "description": "Library for standard jwt validation and generation",
+    "type": "library",
+    "require": {
+        "firebase/php-jwt": "^6.11"
+    },
+    "license": "proprietary",
+    "autoload": {
+        "psr-4": {
+            "Plopster\\JwtAuth\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nicolas Estevez",
+            "email": "esteveznicolas0@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
